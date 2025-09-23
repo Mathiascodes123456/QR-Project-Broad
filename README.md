@@ -196,13 +196,48 @@ PORT=5000
 - Enable HTTPS
 - Set up monitoring and alerts
 
+## Version Control
+
+This project uses Git branching for version control:
+
+### Branches:
+- **`main`** - Production-ready code
+- **`v1.0`** - Stable version 1.0 release
+- **`development`** - Active development branch
+- **`feature/*`** - Feature branches (e.g., `feature/new-analytics`)
+
+### Workflow:
+1. **For new features**: Create a feature branch from `development`
+   ```bash
+   git checkout development
+   git checkout -b feature/your-feature-name
+   ```
+
+2. **For bug fixes**: Create a hotfix branch from `main`
+   ```bash
+   git checkout main
+   git checkout -b hotfix/bug-description
+   ```
+
+3. **For releases**: Merge `development` into `main` and create a version tag
+   ```bash
+   git checkout main
+   git merge development
+   git tag -a v1.1.0 -m "Release version 1.1.0"
+   git push origin main --tags
+   ```
+
+### Current Versions:
+- **v1.0** - Initial release with core QR generation features
+- **development** - Latest development with new features
+
 ## Contributing
 
 1. Fork the repository
-2. Create a feature branch
+2. Create a feature branch from `development`
 3. Make your changes
 4. Add tests if applicable
-5. Submit a pull request
+5. Submit a pull request to `development` branch
 
 ## License
 
